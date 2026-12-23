@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-multipart
+streamlit
+pypdf
+langchain-text-splitters
+sentence-transformers
+chromadb
+ollama
+rank-bm25
+pytest
+ruff
